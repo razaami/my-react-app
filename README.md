@@ -170,25 +170,6 @@ Typography: **Times New Roman**, section headers in **small-caps**, bold for ins
 
 ---
 
-## 🛠️ Customization
-
-### Change bullet indentation
-In `CVGenerator.jsx`, find the bullet `<ul>` tags in the `CVPreview` component:
-```jsx
-<ul style={{ margin: "2px 0 0 20px", padding: 0, listStyle: "none" }}>
-```
-Change `20px` to `0` for flush-left bullets, or any value for custom indentation.
-
-Also update the matching print CSS in `PRINT_STYLES`:
-```css
-.cv-bullets { margin: 2px 0 6px 20px; padding: 0; }
-```
-
-### Change fonts
-In `CVPreview`, update the `fontFamily` in the `base` style object:
-```jsx
-fontFamily: "'Times New Roman', Times, serif",
-```
 
 ### Add a new section
 1. Add the field(s) to `defaultData`
